@@ -148,6 +148,7 @@ Happy Coding! 🚀
 | [0643-maximum-average-subarray-i](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0724-find-pivot-index) |
+| [0860-lemonade-change](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0905-sort-array-by-parity) |
@@ -249,6 +250,7 @@ Happy Coding! 🚀
 | ------- |
 | [0011-container-with-most-water](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0409-longest-palindrome) |
+| [0860-lemonade-change](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0860-lemonade-change) |
 ## Sliding Window
 |  |
 | ------- |
