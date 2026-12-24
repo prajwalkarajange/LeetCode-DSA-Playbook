@@ -129,6 +129,7 @@ Happy Coding! 🚀
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0088-merge-sorted-array) |
@@ -252,6 +253,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0860-lemonade-change) |
@@ -275,6 +277,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0198-house-robber) |
