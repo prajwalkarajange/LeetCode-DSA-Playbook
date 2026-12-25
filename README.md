@@ -128,6 +128,7 @@ Happy Coding! 🚀
 | [0016-3sum-closest](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0035-search-insert-position](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0035-search-insert-position) |
+| [0045-jump-game-ii](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0055-jump-game) |
 | [0074-search-a-2d-matrix](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0074-search-a-2d-matrix) |
@@ -253,6 +254,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0455-assign-cookies) |
@@ -276,6 +278,7 @@ Happy Coding! 🚀
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0121-best-time-to-buy-and-sell-stock) |
