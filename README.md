@@ -146,6 +146,7 @@ Happy Coding! 🚀
 | [0240-search-a-2d-matrix-ii](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0455-assign-cookies) |
 | [0525-contiguous-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0560-subarray-sum-equals-k) |
@@ -180,6 +181,7 @@ Happy Coding! 🚀
 | [0217-contains-duplicate](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0409-longest-palindrome) |
 | [0525-contiguous-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0525-contiguous-array) |
@@ -213,6 +215,7 @@ Happy Coding! 🚀
 | [0217-contains-duplicate](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0977-squares-of-a-sorted-array) |
@@ -349,6 +352,7 @@ Happy Coding! 🚀
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/1189-maximum-number-of-balloons) |
 ## Divide and Conquer
@@ -358,6 +362,7 @@ Happy Coding! 🚀
 | [0191-number-of-1-bits](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0240-search-a-2d-matrix-ii) |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -367,8 +372,14 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0215-kth-largest-element-in-an-array) |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
