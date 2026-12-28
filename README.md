@@ -114,6 +114,7 @@ Happy Coding! 🚀
 | ------- |
 | [0007-reverse-integer](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0009-palindrome-number) |
+| [0231-power-of-two](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0633-sum-of-square-numbers) |
@@ -171,6 +172,7 @@ Happy Coding! 🚀
 | ------- |
 | [0136-single-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0191-number-of-1-bits) |
+| [0231-power-of-two](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -387,6 +389,7 @@ Happy Coding! 🚀
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
