@@ -115,6 +115,7 @@ Happy Coding! 🚀
 | [0007-reverse-integer](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0268-missing-number) |
+| [0509-fibonacci-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0633-sum-of-square-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -289,6 +290,7 @@ Happy Coding! 🚀
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0198-house-robber) |
+| [0509-fibonacci-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0509-fibonacci-number) |
 ## String Matching
 |  |
 | ------- |
@@ -382,4 +384,12 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0347-top-k-frequent-elements) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
