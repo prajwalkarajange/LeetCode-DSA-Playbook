@@ -303,6 +303,7 @@ Happy Coding! 🚀
 ## Stack
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0094-binary-tree-inorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/2390-removing-stars-from-a-string) |
 ## Simulation
@@ -403,4 +404,16 @@ Happy Coding! 🚀
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0039-combination-sum](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0039-combination-sum) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/prajwalkarajange/LeetCode-DSA-Playbook/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
